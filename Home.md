@@ -47,3 +47,43 @@
 * _id_ (тип _int_) — идентификатор потока;
 * _fileSrc_ (массив символов типа _char_) — имя файла-источника;
 * _fileDest_ (массив символов типа _char_) — имя файла- получателя.
+
+***
+
+### Схемы алгоритмов функций
+Схема алгоритма функции _main()_:
+
+![ipr2](https://user-images.githubusercontent.com/29377493/27356768-773f37f6-5618-11e7-8ef6-9bc1e07ac155.png)
+
+Схема алгоритма функции _syncDirectories()_:
+
+![ipr2_sync](https://user-images.githubusercontent.com/29377493/27356771-775742d8-5618-11e7-84be-56626ba31bbf.png)
+
+Схема алгоритма функции _copyFile()_:
+
+![ipr2_copy](https://user-images.githubusercontent.com/29377493/27356765-77339ec8-5618-11e7-921e-74691d7334a6.png)
+
+***
+
+### Результаты выполнения программы
+1) Вывод сообщений об ошибке:
+
+![001](https://user-images.githubusercontent.com/29377493/27356764-771378a0-5618-11e7-9101-536b24655048.png)
+
+2) Вывод результатов синхронизации каталогов _/usr/include/_ и _/home/dubinin/Documents/results/test1/_.
+
+2.1) Структура каталогов **до** запуска программы:
+
+![002](https://user-images.githubusercontent.com/29377493/27356767-773ecf6e-5618-11e7-8c41-20ab8bc71675.png)
+
+2.2) Завершение работы программы:
+
+![003](https://user-images.githubusercontent.com/29377493/27356766-773b9664-5618-11e7-9b3e-b705e7761855.png)
+
+2.3)  Структура каталогов **после** завершения синхронизации:
+
+![004](https://user-images.githubusercontent.com/29377493/27356770-773fcec8-5618-11e7-8247-9475ac6d2300.png)
+
+3) Вывод результатов синхронизации каталогов _/home/.filezilla/_ и _/home/dubinin/Documents/results/test2/_:
+
+![005](https://user-images.githubusercontent.com/29377493/27356769-773f763a-5618-11e7-80e2-3e4e0c75a5ee.png)
